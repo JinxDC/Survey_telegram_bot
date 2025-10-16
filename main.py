@@ -2,7 +2,7 @@ import telebot
 import sqlite3
 import re
 
-BOT_TOKEN = "8260202122:AAEHb8e9ZZvqOYnlMipriPs8xMCF10WHr_c"
+BOT_TOKEN = "TOKEN"
 PATTERN_NUM = r"(\+\d\(\d{3}\)-\d{3}-\d{2})"
 PATTERN_DATE = r"(\d{2}\.\d{2}\.\d{4})"
 PATTERN = fr"%save {PATTERN_DATE}, {PATTERN_NUM}"
